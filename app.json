@@ -1,0 +1,14 @@
+{
+  "expo": {
+    "name": "Rana Dryfruit Shop",
+    "slug": "rana-dryfruit-app",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "android": {
+      "package": "com.ranadryfruit.shop"
+    },
+    "ios": {
+      "bundleIdentifier": "com.ranadryfruit.shop"
+    }
+  }
+}
